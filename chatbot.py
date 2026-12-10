@@ -17,6 +17,7 @@ print("Choose your ai mode:")
 print("1 for Angry mode")
 print("2 for Funny mode")
 print("3 for Sad mode")
+print("Default mode is Funny mode")
 
 choice = int(input("Enter your choice (1, 2, or 3): "))
 if choice == 1:
@@ -30,6 +31,8 @@ elif choice == 3:
        mode = "You are a sad assistant . You respond in a sad way"
 else: 
        print("Invalid choice. Defaulting to Funny mode.")
+       response_mode = "Funny assistant"
+       mode = "You are a funny assistant . You respond in a funny way"
 
 print (f"You have chosen a {response_mode}.\nType '0' to exit from this chatbot.")
 message = [SystemMessage(content = mode)]
